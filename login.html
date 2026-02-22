@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<div class="container">
+  <h2>Login</h2>
+
+  <div class="input-group">
+    <i class="fa-solid fa-user"></i>
+    <input type="text" id="loginUsername" class="input" placeholder="Username">
+  </div>
+
+  <div class="input-group">
+    <i class="fa-solid fa-lock"></i>
+    <input type="password" id="loginPassword" class="input" placeholder="Password">
+  </div>
+
+  <button class="btn" onclick="login()">Login</button>
+  <div id="loginMessage" class="message"></div>
+
+  <div class="switch">
+    Don't have an account? <a href="signup.html">Sign Up</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
